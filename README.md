@@ -1,3 +1,5 @@
+i hate hitler
+
 To run project you need to:
 
 1 - clone via `git clone https://github.com/DimaSribnyi/CurrencyTask.git`
